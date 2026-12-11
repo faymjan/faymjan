@@ -23,7 +23,7 @@ An AI-assisted recruitment intelligence product combining employer normalization
 
 **Python · FastAPI · PostgreSQL · Docker · LLM**
 
-[Project case study / 项目介绍](./JobRadar.md) · [Product entry / 产品入口](https://jobradar.rice.vin/)
+[Project case study / 项目介绍](./JobRadar.md) · [Product / 产品入口](https://jobradar.rice.vin/) · [Source code / 源码](https://github.com/faymjan/job-radar-public)
 
 ### Rice AI Ecosystem — Knowledge, Algorithms & GIS
 

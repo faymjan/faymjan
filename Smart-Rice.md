@@ -5,7 +5,7 @@
 
 Core Team Contributor · Product & System Integration / 核心成员 · 产品与系统集成
 
-[Platform entry / 平台入口](https://shhrice.cn/)
+[Platform entry / 平台入口](https://shhrice.cn/) · [Public source / 公开源码](https://github.com/faymjan/smart-rice-public)
 
 ## Product overview | 产品概览
 

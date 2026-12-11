@@ -5,6 +5,9 @@
 
 Project Contributor · Algorithm Integration & Research Validation / 项目参与者 · 算法集成与研究验证
 
+[Public source / 公开源码](https://github.com/faymjan/rice-algorithms-public)
+
+
 ## Project overview | 项目概览
 
 Rice Algorithms organizes professional agricultural computation into service interfaces, with standardized inputs, task lifecycles, result delivery, and artifact management. It supports downstream business applications and agent workflows.

@@ -5,7 +5,7 @@
 
 Core Team Member · Agent & System Integration / 核心成员 · 智能体与系统集成
 
-[Related Smart Rice platform / 关联数字稻田平台](https://shhrice.cn/)
+[Related Smart Rice platform / 关联数字稻田平台](https://shhrice.cn/) · [Public source / 公开源码](https://github.com/faymjan/rice-agent-public)
 
 ## Project overview | 项目概览
 

@@ -35,9 +35,9 @@ A collaborative smart-agriculture system integrating domain knowledge, agent wor
 
 | Component / 系统组成 | Focus / 核心能力 |
 | --- | --- |
-| [Rice Agent](./Rice-Agent.md) | RAG, agent workflows, structured tool contracts, result validation / 知识检索、智能体编排、工具调用 |
-| [Smart Rice](./Smart-Rice.md) | GIS, farm and field workflows, cross-service integration / 数字稻田、业务流程、空间展示 |
-| [Rice Algorithms](./Rice-Algorithms.md) | Standardized algorithm services and reproducible experiments / 算法服务规范化、实验复现 |
+| [Rice Agent](./Rice-Agent.md) · [source](https://github.com/faymjan/rice-agent-public) | RAG, agent workflows, structured tool contracts, result validation / 知识检索、智能体编排、工具调用 |
+| [Smart Rice](./Smart-Rice.md) · [source](https://github.com/faymjan/smart-rice-public) | GIS, farm and field workflows, cross-service integration / 数字稻田、业务流程、空间展示 |
+| [Rice Algorithms](./Rice-Algorithms.md) · [source](https://github.com/faymjan/rice-algorithms-public) | Standardized algorithm services and reproducible experiments / 算法服务规范化、实验复现 |
 
 **FastAPI · Vue 3 · TypeScript · Milvus · Spring Boot · Cesium · PostgreSQL · Redis**
 

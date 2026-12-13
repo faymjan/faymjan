@@ -23,7 +23,7 @@ An AI-assisted recruitment intelligence product combining employer normalization
 
 **Python · FastAPI · PostgreSQL · Docker · LLM**
 
-[Project case study / 项目介绍](./JobRadar.md) · [Product / 产品入口](https://jobradar.rice.vin/) · [Source code / 源码](https://github.com/faymjan/job-radar-public)
+[Project case study / 项目介绍](./JobRadar.md) · [Product / 产品入口](https://jobradar.rice.vin/) · [Source code / 源码](https://github.com/faymjan/JobRadar)
 
 ### Rice AI Ecosystem — Knowledge, Algorithms & GIS
 
@@ -35,13 +35,13 @@ A collaborative smart-agriculture system integrating domain knowledge, agent wor
 
 | Component / 系统组成 | Focus / 核心能力 |
 | --- | --- |
-| [Rice Agent](./Rice-Agent.md) · [source](https://github.com/faymjan/rice-agent-public) | RAG, agent workflows, structured tool contracts, result validation / 知识检索、智能体编排、工具调用 |
-| [Smart Rice](./Smart-Rice.md) · [source](https://github.com/faymjan/smart-rice-public) | GIS, farm and field workflows, cross-service integration / 数字稻田、业务流程、空间展示 |
-| [Rice Algorithms](./Rice-Algorithms.md) · [source](https://github.com/faymjan/rice-algorithms-public) | Standardized algorithm services and reproducible experiments / 算法服务规范化、实验复现 |
+| [RiceAgent](./Rice-Agent.md) · [source](https://github.com/faymjan/RiceAgent) | RAG, agent workflows, structured tool contracts, result validation / 知识检索、智能体编排、工具调用 |
+| [SmartRice](./Smart-Rice.md) · [source](https://github.com/faymjan/SmartRice) | GIS, farm and field workflows, cross-service integration / 数字稻田、业务流程、空间展示 |
+| [RiceAlgo](./Rice-Algorithms.md) · [source](https://github.com/faymjan/RiceAlgo) | Standardized algorithm services and reproducible experiments / 算法服务规范化、实验复现 |
 
 **FastAPI · Vue 3 · TypeScript · Milvus · Spring Boot · Cesium · PostgreSQL · Redis**
 
-[Smart Rice platform / 关联平台入口](https://shhrice.cn/)
+[SmartRice platform / 在线体验入口](https://shhrice.cn/) · Demo access available upon request / 招聘体验账号可联系获取
 
 The three research components are presented through public project overviews. / 三个科研系统以公开项目介绍形式展示。
 

@@ -5,7 +5,7 @@
 
 Project Lead · Campus practice project / 项目负责人 · 学校实践项目
 
-[Product entry / 产品入口](https://jobradar.rice.vin/) · [Public source / 公开源码](https://github.com/faymjan/job-radar-public)
+[Product entry / 产品入口](https://jobradar.rice.vin/) · [Public source / 公开源码](https://github.com/faymjan/JobRadar)
 
 ## Product overview | 产品概览
 

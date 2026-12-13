@@ -1,4 +1,4 @@
-# Faye Fei · AI Builder
+# Roya Fay · AI Builder
 
 **Building practical AI products, from ideas to working systems.**  
 **从真实问题出发，用 AI 构建产品，用工程验证结果。**

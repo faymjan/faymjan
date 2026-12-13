@@ -1,11 +1,11 @@
-# Rice Agent · Knowledge-Enhanced Multi-Agent System
+# RiceAgent · Knowledge-Enhanced Multi-Agent System
 
 **From domain knowledge to controlled tool execution and traceable results.**  
 **从领域知识到可控的专业工具执行与可追溯结果。**
 
 Core Team Member · Agent & System Integration / 核心成员 · 智能体与系统集成
 
-[Related Smart Rice platform / 关联数字稻田平台](https://shhrice.cn/) · [Public source / 公开源码](https://github.com/faymjan/rice-agent-public)
+[Related Smart Rice platform / 关联数字稻田平台](https://shhrice.cn/) · [Public source / 公开源码](https://github.com/faymjan/RiceAgent)
 
 ## Project overview | 项目概览
 

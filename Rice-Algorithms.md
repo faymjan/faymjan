@@ -1,11 +1,11 @@
-# Rice Algorithms · Canonical Algorithm Services
+# RiceAlgo · Canonical Algorithm Services
 
 **A standardized algorithm-service layer for intelligent agricultural applications.**  
 **面向智慧农业应用的规范化专业算法服务层。**
 
 Project Contributor · Algorithm Integration & Research Validation / 项目参与者 · 算法集成与研究验证
 
-[Public source / 公开源码](https://github.com/faymjan/rice-algorithms-public)
+[Public source / 公开源码](https://github.com/faymjan/RiceAlgo)
 
 
 ## Project overview | 项目概览

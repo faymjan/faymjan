@@ -1,11 +1,11 @@
-# Smart Rice · Digital Paddy Management Platform
+# SmartRice · Digital Paddy Management Platform
 
 **Connecting farm workflows, geospatial visualization, and professional algorithm services.**  
 **连接农业业务、GIS 空间展示与专业算法服务的数字稻田平台。**
 
 Core Team Contributor · Product & System Integration / 核心成员 · 产品与系统集成
 
-[Platform entry / 平台入口](https://shhrice.cn/) · [Public source / 公开源码](https://github.com/faymjan/smart-rice-public)
+[Platform entry / 平台入口](https://shhrice.cn/) · [Public source / 公开源码](https://github.com/faymjan/SmartRice) · Demo access available upon request / 招聘体验账号可联系获取
 
 ## Product overview | 产品概览
 

@@ -7,9 +7,9 @@
 
 ## About me | 关于我
 
-I'm a master's candidate at Nanjing Agricultural University with an undergraduate background in Computer Science and Technology. I build AI-assisted applications through product design, workflow orchestration, system integration, and iterative validation. I am especially interested in turning emerging AI capabilities into useful products.
+Hi, I'm Roya Fay — feel free to call me Faye. I'm a master's candidate at Nanjing Agricultural University with an undergraduate background in Computer Science and Technology. I build AI-assisted applications through product design, workflow orchestration, system integration, and iterative validation. I am especially interested in turning emerging AI capabilities into useful products.
 
-南京农业大学农业工程与信息技术硕士在读，计算机科学与技术本科，预计 2027 年毕业。我关注 AI 原生产品从 0 到 1 的探索，实践方向涵盖产品设计、Agent 应用、AI 协同开发与复杂系统集成。
+我是 Roya Fay，平时也可以叫我 Faye。南京农业大学农业工程与信息技术硕士在读，计算机科学与技术本科，预计 2027 年毕业。我关注 AI 原生产品从 0 到 1 的探索，实践方向涵盖产品设计、Agent 应用、AI 协同开发与复杂系统集成。
 
 ## Selected projects | 精选项目
 
